@@ -1,0 +1,1 @@
+import{t}from"./doc-page-CTgkenMC.js";import{m as e,x as n}from"./index-DQYVcMxN.js";var r=n();function i(){let{t:n}=e();return r.jsx(t,{doc:n.legal})}export{i as component};

@@ -1,0 +1,1 @@
+import{n as e}from"./article-states-B3D6Nx-F.js";var t=e;export{t as notFoundComponent};

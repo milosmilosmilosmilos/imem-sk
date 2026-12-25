@@ -1,0 +1,1 @@
+import{t}from"./article-states-B3D6Nx-F.js";var e=t;export{e as errorComponent};
